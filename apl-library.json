@@ -1,0 +1,20 @@
+{
+  "name": "presidio_image_redactor",
+  "package": "presidio-image-redactor",
+  "version": "1.0.0",
+  "title": "مكتبة presidio_image_redactor للغة APL",
+  "description": "مكتبة presidio_image_redactor للغة APL. كلمات عربية للغة APL تلف حزمة presidio_image_redactor.",
+  "entry": "presidio_image_redactor_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "presidio-image-redactor"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "presidio_image_redactor"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-presidio_image_redactor"
+}
