@@ -1,3 +1,5 @@
+Last updated: 2026-12-11
+
 # مكتبة presidio_image_redactor للغة APL
 
 مكتبة presidio_image_redactor للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `presidio_image_redactor`.
